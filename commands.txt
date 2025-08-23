@@ -1,0 +1,3 @@
+command for initailiaze git -git init 
+command for adding modified list to staging area->git add -A 
+command for listing all staging files to local repository->git commit -m  " message"
